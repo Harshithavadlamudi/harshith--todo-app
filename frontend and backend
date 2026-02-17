@@ -1,0 +1,21 @@
+git init
+git add .
+git commit -m "Initial commit - Full stack Todo App"
+git remote add origin https://github.com/<your-username>/harshitha-todo-app.git
+git branch -M main
+git push -u origin main
+.gradle/
+build/
+out/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+node_modules/
+build/
+dist/
+.env
+git add .
+git commit -m "Add gitignore files"
+git push
